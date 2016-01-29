@@ -1,2 +1,2 @@
 Welcome to the testgitrepo wiki!
-[wiki test](wikitestfile.md)
+[wiki test](https://github.com/denineguy/testgitrepo/wiki/wikitestfile)
